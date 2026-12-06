@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="assets/krionix-banner-transparent.png" alt="Krionix" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/krionix-banner-transparent.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/krionix-banner-light.png">
+  <img src="assets/krionix-banner-light.png" alt="Krionix" width="100%">
+</picture>
 
 **Независимые технологии и развитие цифровых проектов**
 
